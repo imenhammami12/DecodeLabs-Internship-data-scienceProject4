@@ -180,13 +180,6 @@ Project4_SentimentAnalysis/
 
 ---
 
-## ✅ Key Learnings
-- Why removing "not" from stop-words silently destroys sentiment meaning
-- How POS-guided lemmatization beats stemming for linguistic accuracy
-- Why bigrams are essential to capture negated phrases TF-IDF unigrams would miss
-- Why CSR sparse storage is non-negotiable at 10,000+ features
-- Why Laplace smoothing prevents a single unseen word from zeroing out a prediction
-- Why a tie in test accuracy between two models still requires a documented selection rationale
 
 ---
 
